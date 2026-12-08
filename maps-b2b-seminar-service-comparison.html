@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+
+<html lang="ja"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="light" name="color-scheme"/><title>BtoBセミナー集客・リード獲得支援サービス比較 | MAPS v1.2</title><style>
+/* Editorial Design System v1.3.0 | B2B Marketing Fieldnotes | 2026-11-05
+   Self-hosted, no JavaScript CSS framework required. */
+:root {
+  color-scheme: light;
+  --ink:#14243c; --ink-2:#263851; --body:#33445d; --muted:#687a90;
+  --blue:#255cbd; --blue-2:#3778da; --aqua:#16a7a0; --deep:#101d35;
+  --canvas:#f5f7fa; --paper:#ffffff; --panel:#f8fafc; --line:#dae3ee;
+  --soft-blue:#eef4fd; --soft-green:#eaf8f5; --soft-amber:#fff6e4;
+  --radius:18px; --shadow:0 8px 28px rgba(24,50,82,.055);
+  --font:'Noto Sans JP','Hiragino Kaku Gothic ProN','Hiragino Sans','Yu Gothic',Meiryo,sans-serif;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:30px; }
+body { margin:0; color:var(--body); font-family:var(--font); line-height:1.85; background:var(--canvas); -webkit-font-smoothing:antialiased; font-feature-settings:'palt'; }
+a { color:var(--blue); text-underline-offset:3px; text-decoration-thickness:1px; }
+a:hover { color:#16469d; }
+a:focus-visible, button:focus-visible { outline:3px solid var(--aqua); outline-offset:4px; border-radius:4px; }
+.skip-link { position:absolute; top:-80px; left:16px; z-index:99; padding:9px 15px; background:white; color:var(--blue); border-radius:8px; }
+.skip-link:focus { top:16px; }
+#progress { position:fixed; top:0; left:0; z-index:90; height:4px; width:0; background:linear-gradient(90deg,var(--blue),var(--aqua)); }
+.sitebar { max-width:1120px; margin:auto; padding:25px 24px 15px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+.sitebar-brand { color:var(--ink); text-decoration:none; font-size:13px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+.sitebar-brand span { display:inline-block; width:10px; height:10px; margin-right:10px; border:3px solid var(--aqua); transform:rotate(45deg); }
+.sitebar-descriptor { color:var(--muted); letter-spacing:.08em; font-size:11px; font-weight:700; }
+.page { max-width:1110px; margin:0 auto 76px; padding:0 24px; }
+.page-paper { background:var(--paper); border:1px solid #e7edf5; border-radius:24px; box-shadow:0 14px 50px rgba(25,46,75,.065); overflow:hidden; }
+.article-header { padding:50px max(35px,calc((100% - 860px)/2)) 28px; }
+.kicker-row { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:24px; font-size:12px; color:var(--muted); }
+.kicker { display:inline-block; color:var(--blue); background:var(--soft-blue); border:1px solid #cfe0f6; border-radius:5px; font-size:10px; padding:4px 10px; font-weight:800; letter-spacing:.09em; text-transform:uppercase; }
+.article-header h1 { color:var(--ink); font-size:clamp(1.8rem,4vw,2.72rem); line-height:1.42; letter-spacing:-.028em; font-weight:800; margin:0; overflow-wrap:anywhere; }
+.article-header .headline-secondary { display:block; color:var(--blue); margin-top:8px; font-size:.79em; line-height:1.55; font-weight:750; }
+.article-lede { font-size:1.08rem; line-height:1.95; color:#42536a; max-width:800px; margin:24px 0 0; }
+.hero-figure { max-width:940px; margin:0 auto 16px; padding:0 24px; }
+.hero-photo { height:clamp(225px,31vw,345px); background:linear-gradient(135deg,#132c4b 0%,#1f5899 54%,#0b766d 100%); border-radius:16px 16px 0 0; overflow:hidden; position:relative; }
+.hero-photo:after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,rgba(7,16,31,.50),transparent 74%); pointer-events:none; }
+.hero-photo img { display:block; width:100%; height:100%; object-fit:cover; color:transparent; }
+.article-content, .article-summary, .article-references { max-width:860px; margin:0 auto; }
+.article-content { padding:14px 0 24px; font-size:1.045rem; }
+.article-content > p { line-height:2.03; letter-spacing:.015em; margin:0 0 25px; }
+.article-content > h2 { color:var(--ink); font-size:clamp(1.35rem,2.5vw,1.69rem); line-height:1.5; font-weight:800; margin:66px 0 25px; padding:6px 0 15px 17px; border-left:5px solid var(--blue); border-bottom:1px solid var(--line); }
+.article-content > h2:first-child { margin-top:35px; }
+.article-content strong { color:var(--ink); font-weight:750; }
+.article-content > h3 { font-size:1.22rem; margin:35px 0 16px; color:var(--ink); }
+.article-content > ul, .article-content > ol { padding-left:26px; margin:8px 0 30px; line-height:1.9; }
+.article-content > ul li, .article-content > ol li { padding-left:3px; margin-bottom:14px; }
+.article-content > ul li::marker, .article-content > ol li::marker { color:var(--blue); font-weight:700; }
+.article-content > ul.scenarios { list-style:disc; }
+.article-content > ul.scenarios li { margin-bottom:18px; }
+.article-content > ol.cause-list { padding-left:29px; }
+.article-content > ol.cause-list li { padding:1px 0 5px 8px; }
+.article-content > blockquote { margin:30px 0 34px; padding:20px 25px; border-left:5px solid var(--blue-2); border-radius:0 12px 12px 0; background:var(--soft-blue); color:var(--ink-2); font-size:1.15rem; font-weight:700; line-height:1.85; }
+.article-content > blockquote p { margin:0; color:inherit; }
+.article-content > p:has(strong):first-letter { color:inherit; }
+.data-figure { border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; background:#fff; box-shadow:var(--shadow); margin:33px 0 46px; }
+.data-figure figcaption, .figure-head { margin:0; padding:21px 24px 16px; background:linear-gradient(110deg,#f6f9fd,#fff); border-bottom:1px solid var(--line); }
+.figure-no { display:inline-block; color:var(--blue); font-size:10px; font-weight:850; letter-spacing:.13em; text-transform:uppercase; }
+.figure-title { margin:4px 0 0; font-size:1.05rem; font-weight:800; line-height:1.55; color:var(--ink); }
+.figure-body { padding:22px 24px 24px; }
+.figure-caption { margin:0; font-size:.77rem; line-height:1.7; color:var(--muted); padding:13px 24px 16px; background:var(--panel); border-top:1px solid var(--line); }
+.compare-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.compare-panel { border:1px solid var(--line); border-radius:12px; background:var(--panel); padding:16px; min-width:0; }
+.compare-panel.soccer { background:#eef9f3; border-color:#cfe8da; }
+.panel-kicker { color:var(--blue); font-size:11px; font-weight:800; margin:0 0 13px; letter-spacing:.03em; }
+.soccer .panel-kicker { color:#176b58; }
+.panel-note { color:#53677a; font-size:.8rem; line-height:1.8; margin:14px 0 0; }
+.field { height:150px; width:100%; background:repeating-linear-gradient(90deg,rgba(50,143,110,.05) 0 40px,rgba(50,143,110,.015) 40px 80px); border:2px solid #92c9ac; position:relative; border-radius:7px; }
+.field:before { content:''; position:absolute; top:0; bottom:0; left:50%; border-left:1px solid #acd1bb; }
+.field:after { content:''; position:absolute; width:57px; height:57px; border:1px solid #acd1bb; left:50%; top:50%; transform:translate(-50%,-50%); border-radius:50%; }
+.player,.ball { position:absolute; width:15px; height:15px; border-radius:50%; box-shadow:0 1px 2px #0002; }
+.player { background:#e78372; z-index:2; }
+.player:nth-child(even) { background:#467acc; }
+.ball { background:#1b2d42; border:2px solid white; z-index:3; left:50%; top:49%; }
+.task-stack { display:grid; gap:8px; }
+.task-stack div { border:1px solid #d4e0f0; background:#fff; border-radius:7px; padding:5px 11px; font-weight:650; font-size:.84rem; color:var(--ink-2); }
+.stats-group-title { display:flex; gap:8px; align-items:center; color:#52697f; font-size:.76rem; font-weight:750; margin:20px 0 12px; }
+.stats-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:11px; }
+.stats-grid.three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.stats-grid.single { grid-template-columns:repeat(1,minmax(0,1fr)); max-width:310px; }
+.stat { border:1px solid var(--line); border-radius:12px; padding:18px 14px 15px; background:var(--panel); min-width:0; border-top:4px solid var(--blue); }
+.stat.teal { border-top-color:var(--aqua); }
+.stat.amber { border-top-color:#d9a443; }
+.stat .number { display:block; color:var(--ink); font-size:clamp(1.5rem,3vw,2.05rem); font-weight:850; line-height:1.2; letter-spacing:-.05em; }
+.stat .value-label { display:block; margin-top:9px; font-size:.73rem; color:#4b6177; font-weight:650; line-height:1.65; }
+.metrics-block { margin:25px 0 34px; }
+.table-wrap { width:100%; overflow-x:auto; }
+.data-table { border-collapse:collapse; width:100%; min-width:630px; font-size:.84rem; line-height:1.68; }
+.data-table th { background:#f1f5fb; color:var(--ink); font-size:.76rem; letter-spacing:.02em; text-align:left; border-bottom:2px solid #c8d9ec; padding:13px 12px; }
+.data-table td { padding:14px 12px; border-bottom:1px solid var(--line); vertical-align:middle; }
+.data-table tbody tr:last-child td { border-bottom:none; }
+.data-table td:first-child { font-weight:800; color:var(--ink); width:30%; }
+.pill { display:inline-block; font-size:.73rem; font-weight:750; border-radius:30px; padding:4px 10px; white-space:normal; }
+.pill.ok { color:#176e57; background:#e0f7ee; }
+.pill.maybe { color:#8b651d; background:#fff4d8; }
+.pill.no { color:#a0444d; background:#ffebed; }
+.question-list { list-style:none; margin:0; padding:0; display:grid; gap:11px; }
+.question-list li { border:1px solid rgba(148,189,211,.25); padding:14px 16px; border-radius:9px; background:rgba(255,255,255,.06); display:flex; gap:15px; }
+.question-no { width:26px; height:26px; border-radius:50%; flex:0 0 26px; border:1px solid #63bba8; color:#9fe3d0; font-weight:850; font-size:.85rem; display:grid; place-items:center; }
+.question-copy strong { color:#fff; font-weight:750; display:block; line-height:1.65; font-size:1rem; }
+.question-copy span { color:#b6c6d7; display:block; font-size:.78rem; line-height:1.75; margin-top:4px; }
+.dark-figure { background:var(--deep); color:white; border-color:var(--deep); }
+.dark-figure .figure-head { background:var(--deep); border-bottom:1px solid #30435e; }
+.dark-figure .figure-title { color:#fff; }
+.dark-figure .figure-no { color:#8de4c8; }
+.dark-figure .figure-body { padding-top:20px; }
+.trap-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px; }
+.trap-card { border:1px solid #dbe4ee; border-radius:11px; padding:16px; background:#f8fafc; }
+.trap-card .trap-num { display:inline-block; background:#fff0d9; color:#935e19; border-radius:5px; padding:2px 8px; font-size:10px; font-weight:800; }
+.trap-card h4 { font-size:.98rem; color:var(--ink); margin:10px 0 6px; }
+.trap-card p { font-size:.79rem; color:#53687b; line-height:1.75; margin:0; }
+.article-summary { margin-top:25px; margin-bottom:48px; background:var(--soft-blue); border:1px solid #d6e5f8; border-radius:var(--radius); padding:24px 29px 27px; }
+.article-summary h2 { color:var(--ink); font-size:1.05rem; margin:0 0 12px; padding-bottom:11px; border-bottom:1px solid #cbddec; }
+.summary-list { padding-left:20px; margin:0; }
+.summary-list li { padding-left:3px; margin-bottom:11px; font-size:.91rem; line-height:1.78; }
+.summary-list li:last-child { margin-bottom:0; }
+.summary-list strong { color:var(--ink); }
+.summary-list li::marker { color:var(--blue); }
+.notice { border-left:3px solid #9fb7d3; background:#f6f9fc; color:#4b5f74; padding:16px 20px; margin:25px 0; font-size:.87rem; line-height:1.9; }
+.criteria-list { display:grid; gap:10px; margin:23px 0 32px; list-style:none; padding:0; }
+.criteria-list li { display:flex; align-items:flex-start; gap:12px; border:1px solid var(--line); border-radius:10px; padding:13px 16px; background:#fff; font-size:.87rem; line-height:1.7; }
+.criteria-index { width:25px; height:25px; border-radius:50%; flex:0 0 25px; display:grid; place-items:center; color:var(--blue); background:var(--soft-blue); font-weight:800; }
+.criteria-list strong { margin-right:7px; }
+.boundary-layout { display:grid; grid-template-columns:3fr auto 1fr; gap:13px; align-items:stretch; }
+.zone { background:#f2f7fe; border:1px solid #c9dcf7; border-radius:12px; padding:14px; min-width:0; }
+.zone.final-zone { background:#f7f9fc; border-color:#d7e0ec; }
+.zone-label { display:block; color:var(--blue); font-size:.74rem; line-height:1.5; margin-bottom:12px; font-weight:800; }
+.steps-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }
+.step-tile { background:#fff; padding:12px 7px; border:1px solid #d3e2f4; border-radius:7px; min-width:0; text-align:center; }
+.step-tile small { display:block; color:var(--blue); font-size:.62rem; font-weight:850; }
+.step-tile strong { display:block; color:var(--ink); font-size:.79rem; }
+.step-tile span { display:block; color:#6d8093; font-size:.66rem; margin-top:5px; }
+.boundary-marker { align-self:center; color:#a64b50; border:1px dashed #cd777b; background:#fff2f2; font-size:.73rem; line-height:1.5; font-weight:800; padding:9px 12px; border-radius:10px; text-align:center; }
+.final-zone p { font-size:.8rem; line-height:1.8; margin:6px 0; }
+.final-zone .small-note { font-size:.69rem; line-height:1.6; color:#8f5860; }
+.action-steps { list-style:none; margin:25px 0 18px; padding:0; display:grid; gap:16px; }
+.action-card { border:1px solid var(--line); border-radius:12px; padding:21px 23px; background:#fff; box-shadow:0 3px 11px rgba(35,60,90,.035); }
+.action-step-head { display:flex; align-items:flex-start; gap:15px; margin-bottom:13px; }
+.action-step-number { flex:0 0 38px; width:38px; height:38px; border-radius:9px; background:var(--soft-blue); color:var(--blue); display:grid; place-items:center; font-size:1rem; font-weight:800; }
+.action-step-tag { font-size:.65rem; color:var(--blue); font-weight:850; letter-spacing:.12em; }
+.action-step-head h3 { font-size:1rem; color:var(--ink); line-height:1.6; margin:3px 0 0; }
+.action-card-body { color:var(--body); font-size:.9rem; line-height:1.87; }
+.action-card-body > div + div { margin-top:12px; }
+.action-card-body strong { color:var(--ink); }
+.action-card-panel { background:#f7faff; border:1px solid #e5edf6; border-radius:8px; padding:12px 14px; }
+.action-card-panel strong { display:block; margin-bottom:2px; }
+.action-budget-note { background:#effaf5; border:1px solid #d2eee2; padding:11px 15px; border-radius:8px; font-size:.84rem; color:#216f57; font-weight:750; margin:15px 0 24px; }
+.action-budget-note span { padding:0 8px 0 0; }
+.quote-panel { background:var(--deep); color:#f4f7ff; margin:28px 0; padding:23px 26px; border-left:5px solid var(--aqua); border-radius:0 12px 12px 0; }
+.quote-panel .quote-eyebrow { display:block; color:#91e3d2; font-size:.74rem; font-weight:800; letter-spacing:.05em; margin-bottom:12px; }
+.quote-panel p { font-size:.97rem; line-height:1.88; margin:0; color:inherit; }
+.article-content > p.closing-line { font-size:1.06rem; font-weight:800; color:var(--ink); border-left:4px solid var(--blue); padding-left:17px; }
+.article-references { border-top:1px solid var(--line); margin-top:20px; padding-top:25px; }
+.article-references h2 { font-size:.89rem; letter-spacing:.045em; color:var(--ink); margin:0 0 10px; }
+.article-references ul { padding-left:20px; margin:0; font-size:.8rem; line-height:1.85; }
+.article-references li { margin-bottom:5px; }
+
+/* MAPS editorial footer: understated white / charcoal design */
+.article-footer {
+  max-width:860px;
+  margin:48px auto 0;
+  padding:25px 0 24px;
+  border:0;
+  border-top:1px solid #dfe3e8;
+  border-radius:0;
+  background:#ffffff;
+  color:#4b5563;
+  display:block;
+  font-size:.75rem;
+}
+.footer-brand { display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 12px; line-height:1.55; }
+.footer-brand strong { color:#1f2937; font-size:1.12rem; letter-spacing:.065em; font-weight:750; }
+.footer-brand span { color:#626b76; font-size:.77rem; }
+.footer-motto { margin:7px 0 19px; color:#69727d; font-size:.78rem; line-height:1.75; }
+.footer-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:7px 18px; border-top:1px solid #eef0f2; padding-top:12px; color:#737b86; font-size:.70rem; }
+@media(max-width:700px) { .article-footer { padding:23px 0 21px; border-radius:0; } .footer-brand { display:block; } .footer-brand span { display:block; margin-top:2px; } .footer-bottom { flex-direction:column; align-items:flex-start; gap:5px; } }
+
+.inner-pad { padding:0 34px; }
+@media (max-width:900px) {
+ .article-header { padding:42px 36px 23px; }
+ .article-content,.article-summary,.article-references,.article-footer { max-width:100%; }
+ .boundary-layout { grid-template-columns:1fr; }
+ .boundary-marker { justify-self:center; }
+}
+@media (max-width:700px) {
+ .sitebar { padding:20px 17px 14px; }
+ .page { padding:0 10px; margin-bottom:35px; }
+ .page-paper { border-radius:18px; }
+ .article-header { padding:32px 22px 18px; }
+ .article-header h1 { font-size:1.67rem; }
+ .article-lede { font-size:.96rem; }
+ .hero-figure { padding:0 12px; }
+ .hero-photo { height:210px; }
+ .inner-pad { padding:0 22px; }
+ .article-content { font-size:.95rem; }
+ .article-content > h2 { margin-top:45px; font-size:1.3rem; }
+ .article-content > p { line-height:1.98; }
+ .article-summary { margin-top:22px; margin-bottom:30px; padding:18px 19px; }
+ .compare-grid,.trap-grid { grid-template-columns:1fr; }
+ .stats-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .stats-grid.three { grid-template-columns:1fr; }
+ .stats-grid.single { grid-template-columns:1fr; }
+ .data-figure .figure-body { padding:15px; }
+ .data-figure figcaption { padding:16px; }
+ .steps-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .action-card { padding:15px 17px; }
+ .sitebar-descriptor { font-size:10px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+@media print {
+ body { background:#fff; }
+ .page { padding:0; margin:0; }
+ .page-paper { border:0; box-shadow:none; }
+ .sitebar, #progress, .skip-link { display:none; }
+ .article-header { padding-top:5px; }
+ .data-figure, .action-card, .stat { break-inside:avoid; }
+ .hero-photo { height:180px; }
+}
+
+
+/* MQL page-specific refinements; core Editorial System remains unchanged. */
+.article-header .article-lede { max-width:810px; margin-top:24px; font-size:1.05rem; line-height:1.95; }
+.article-lede-question { margin:12px 0 0; color:var(--ink); font-size:1.00rem; font-weight:700; }
+.hero-figure { margin-bottom:0; }
+.hero-photo { height:clamp(230px,36vw,410px); }
+.hero-photo:after { background:linear-gradient(180deg,transparent 65%,rgba(10,23,42,.09) 100%); }
+.hero-photo img { object-position:center 54%; }
+.article-summary { margin-top:34px; margin-bottom:20px; }
+.article-summary h2 { font-size:1.08rem; }
+.article-content > h2:first-child { margin-top:45px; }
+@media(max-width:700px){
+ .article-header .article-lede { font-size:.96rem; line-height:1.86; margin-top:18px; }
+ .article-lede-question { font-size:.92rem; line-height:1.8; margin-top:10px; }
+ .hero-photo { height:220px; }
+ .hero-photo img { object-position:56% 50%; }
+ .article-summary { margin-top:26px; margin-bottom:7px; }
+ .article-content > h2:first-child { margin-top:38px; }
+}
+
+/* MAPS MQL page v2: concrete youth soccer scene inside article, original business hero */
+.hero-photo img{object-position:center center;}
+.hero-photo:after{background:linear-gradient(180deg,transparent 78%,rgba(10,23,42,.09) 100%);}
+.summary-intro{color:var(--ink-2);font-size:.91rem;line-height:1.8;margin:0 0 11px;}
+.article-summary .summary-list{padding-left:24px;}
+.article-summary .summary-list li{margin-bottom:13px;}
+.soccer-scene{border-radius:9px;overflow:hidden;background:#dbefe4;aspect-ratio:4/3;}
+.soccer-scene img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;}
+.compare-panel .panel-note{margin:13px 0 1px;}
+.compare-panel:not(.soccer){display:flex;flex-direction:column;}
+.compare-panel:not(.soccer) .task-stack{margin-top:6px;gap:10px;}
+.compare-panel:not(.soccer) .task-stack div{padding:9px 11px;}
+.compare-panel:not(.soccer) .panel-note{margin-top:auto;padding-top:15px;}
+@media(max-width:700px){
+ .summary-intro{font-size:.87rem;}
+ .hero-photo img{object-position:center center;}
+ .soccer-scene{aspect-ratio:4/3;}
+ .compare-panel:not(.soccer) .panel-note{margin-top:14px;padding-top:0;}
+}
+
+/* No externally hosted image dependency: original SVG illustrations are inline. */
+.hero-vector{display:block;width:100%;height:100%;object-fit:cover}
+.hero-photo:after{display:none}
+.soccer-scene svg{display:block;width:100%;height:auto;aspect-ratio:700/410;background:#eaf7ed;border-radius:8px}
+@media(max-width:700px){.hero-vector{height:100%;width:100%}}
+
+/* Photo hero and credits | rev. 2026-11-05 */
+.hero-photo { background:#e5ebf2; }
+.hero-photo img { display:block; width:100%; height:100%; object-fit:cover; object-position:center 48%; }
+@media(max-width:700px) { .hero-photo img { object-position:center 50%; } }
+
+/* 4 causes x actions | accessible responsive table | 2026-11-05 */
+#cause-action-table { scroll-margin-top:22px; }
+#cause-action-table:target { outline:3px solid rgba(22,167,160,.35); outline-offset:5px; }
+.summary-jump { margin:14px 0 0; font-size:.84rem; font-weight:750; }
+.summary-jump a { display:inline-flex; align-items:center; gap:8px; text-decoration:none; border-bottom:1px solid var(--blue); padding-bottom:3px; }
+.summary-jump a::after { content:' ↓'; }
+#cause-action-table .figure-title { font-size:1.12rem; }
+#cause-action-table .data-table td:last-child { min-width:155px; }
+@media (max-width:700px) {
+  #cause-action-table .figure-body { padding:15px; }
+  #cause-action-table .table-wrap { overflow:visible; }
+  #cause-action-table .data-table { display:block; width:100%; min-width:0; border-collapse:separate; font-size:.89rem; }
+  #cause-action-table .data-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  #cause-action-table .data-table tbody { display:grid; gap:13px; }
+  #cause-action-table .data-table tbody tr { display:block; border:1px solid #cfdae7; border-radius:11px; overflow:hidden; background:white; box-shadow:0 2px 6px rgba(24,50,82,.04); }
+  #cause-action-table .data-table td { display:block; width:auto !important; min-width:0 !important; border-bottom:1px solid #e9eff6; padding:11px 15px; text-align:left; overflow-wrap:anywhere; }
+  #cause-action-table .data-table tbody tr td:last-child { border-bottom:0; }
+  #cause-action-table .data-table td:first-child { background:#eff5fd; color:#162b46; font-size:.98rem; font-weight:800; padding-top:12px; padding-bottom:12px; }
+  #cause-action-table .data-table td:not(:first-child)::before { display:block; content:attr(data-label); color:#65788c; font-size:.72rem; line-height:1.5; font-weight:750; margin:0 0 4px; }
+  #cause-action-table .data-table td .pill { font-size:.79rem; font-weight:780; }
+  .summary-jump { line-height:1.6; }
+}
+
+/* Photo fallback when remote image is unavailable. */
+.hero-photo{position:relative;background:linear-gradient(120deg,#152846,#177a83);min-height:210px}
+.hero-photo img{position:relative;z-index:1}
+.hero-photo img[hidden]{display:none!important}
+
+/* MAPS editorial: aligned ACTION / evidence / WHY labels in every step. */
+.action-card-body { display:grid; gap:9px; }
+.action-card-body > .action-detail-row + .action-detail-row { margin-top:0; }
+.action-detail-row {
+  display:grid;
+  grid-template-columns:118px minmax(0,1fr);
+  align-items:start;
+  gap:14px;
+  padding:12px 14px;
+  border:1px solid transparent;
+  border-radius:8px;
+}
+.action-detail-row .action-detail-label {
+  color:var(--ink);
+  font-size:.85rem;
+  font-weight:800;
+  line-height:1.82;
+  white-space:nowrap;
+}
+.action-detail-row .action-detail-copy {
+  min-width:0;
+  line-height:1.87;
+}
+.action-detail-row.is-reference { background:#f7faff; border-color:#e5edf6; }
+@media(max-width:620px) {
+  .action-detail-row { grid-template-columns:minmax(0,1fr); gap:3px; padding:10px 12px; }
+  .action-detail-row .action-detail-label { font-size:.86rem; }
+}
+
+/* MAPS v1.3.0: hero is a photo, credit only at bottom-right; NO caption band. */
+.hero-figure { position:relative; }
+.hero-figure .hero-photo { border-radius:16px; overflow:hidden; }
+.hero-figure .hero-photo img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
+.hero-figure > figcaption.hero-credit {
+  position:absolute; right:37px; bottom:13px; z-index:3;
+  max-width:calc(100% - 72px); text-align:right;
+  background:transparent; border:0; box-shadow:none; border-radius:0; padding:0; margin:0;
+  color:#fff; font-size:.68rem; line-height:1.45; font-weight:500;
+  text-shadow:0 1px 3px rgba(0,0,0,.90),0 1px 10px rgba(0,0,0,.70);
+}
+.hero-figure > figcaption.hero-credit a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+@media(max-width:700px){
+  .hero-figure > figcaption.hero-credit { right:25px; bottom:9px; max-width:calc(100% - 50px); font-size:.62rem; }
+}
+
+
+:root{--ink:#192e42;--muted:#526578;--navy:#15334f;--blue:#21618a;--teal:#146d70;--line:#d8e2e9;--paper:#fff;--bg:#f2f6f8}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;font-size:15px;line-height:1.85;overflow-wrap:anywhere}a{color:#185c85;text-decoration:underline;text-underline-offset:3px}a:hover{color:#0c7779}header{background:var(--navy);color:#fff;border-bottom:4px solid #319193}.wrap{max-width:1200px;margin:auto;padding:0 32px}.top{padding-top:44px;padding-bottom:40px}.eyebrow{font-size:12px;letter-spacing:.12em;font-weight:700;color:#a8d7db}h1{font-size:clamp(27px,4vw,41px);line-height:1.4;margin:12px 0 10px;letter-spacing:.01em}header p{max-width:890px;color:#e1ebf2;margin:0} .meta{font-size:12px;color:#b9cbd9;margin-top:20px}nav{background:white;border-bottom:1px solid var(--line)}nav .wrap{display:flex;flex-wrap:wrap;gap:10px 25px;padding-top:12px;padding-bottom:12px}nav a{font-size:13px;font-weight:700;text-decoration:none}main{padding-top:28px!important;padding-bottom:48px!important}section{background:white;padding:29px 32px;margin:0 0 22px;border:1px solid var(--line);border-radius:10px;scroll-margin-top:16px}h2{font-size:23px;line-height:1.5;margin:0 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line);color:var(--navy)}h2 span{font-size:12px;color:var(--teal);letter-spacing:.08em;margin-right:10px;vertical-align:middle}h3{font-size:17px;line-height:1.6;margin:20px 0 8px;color:var(--navy)}p{margin:0 0 13px}p:last-child{margin-bottom:0}.lead{font-size:17px;font-weight:700;line-height:1.8}.note{font-size:12.5px;color:var(--muted);line-height:1.75}.rule{border-left:4px solid var(--teal);padding:4px 0 4px 17px;margin:18px 0}.flow{display:grid;grid-template-columns:1fr 26px 1.3fr 26px 1fr;gap:8px;align-items:stretch;margin:20px 0}.stage{background:#f4f8fa;border:1px solid var(--line);border-radius:7px;padding:15px}.stage b{display:block;color:var(--teal);font-size:14px;margin-bottom:6px}.stage small{display:block;font-size:13px;line-height:1.7}.arrow{align-self:center;text-align:center;color:var(--teal);font-size:22px}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:7px}table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.65;text-align:left}th{background:#e9f1f5;color:#18364e;font-weight:700;vertical-align:top}th,td{padding:12px 11px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#f8fafb}.services{min-width:950px}.services th:first-child,.services td:first-child{width:44px;text-align:center;color:var(--muted)}.services th:nth-child(2){width:160px}.services th:nth-child(3){width:225px}.services th:nth-child(4){width:195px}.services th:nth-child(5){width:165px}.svc{font-weight:700;display:block;font-size:14px}.sub{display:block;color:var(--muted);font-size:12px;margin-top:4px}.src{font-size:11px;white-space:nowrap}.anchor{background:#eaf5f3!important}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tile{border:1px solid var(--line);border-radius:7px;padding:16px}.tile h3{margin:0 0 8px;font-size:16px}.tile p{font-size:13px}.metric{font-size:26px;font-weight:700;color:var(--navy);line-height:1.3;font-variant-numeric:tabular-nums}.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}.calc{min-width:540px}.calc td:not(:first-child),.calc th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.calc tr:last-child{font-weight:700;background:#edf5f4}.check td:first-child{font-weight:700;width:23%}.check{min-width:570px}ol,ul{padding-left:1.4em;margin:8px 0 14px}li{margin:5px 0}.refs{font-size:13px;columns:2;column-gap:35px}.refs li{break-inside:avoid}footer{color:var(--muted);font-size:12px;text-align:center;padding:8px 0 32px}.pill{font-size:11px;font-weight:700;color:var(--teal);display:inline-block;margin-left:5px}.num{white-space:nowrap}@media(max-width:700px){.wrap{padding-left:15px;padding-right:15px}.top{padding-top:26px;padding-bottom:28px}section{padding:20px 16px;margin-bottom:14px}h2{font-size:20px}.flow{grid-template-columns:1fr}.arrow{transform:rotate(90deg);line-height:1}.grid,.metrics{grid-template-columns:1fr}.refs{columns:1}.lead{font-size:16px}nav .wrap{gap:6px 14px}}@media print{body{background:#fff;font-size:10pt}header{background:white;color:var(--navy);border-bottom:2px solid var(--teal)}header p,.meta,.eyebrow{color:var(--muted)}.wrap{max-width:none;padding:0}nav{display:none}section{border:0;padding:15px 0;margin:0;break-inside:auto}h2,h3{break-after:avoid}tr,.tile,.stage{break-inside:avoid}.tablewrap{overflow:visible}.services,.calc,.check{min-width:0}table{font-size:8pt}th,td{padding:6px}.refs{columns:1}a{color:inherit}footer{padding:10px}}
+
+.wrap{max-width:1560px}.services{min-width:1330px;table-layout:fixed}.services th:nth-child(1){width:42px}.services th:nth-child(2){width:142px}.services th:nth-child(3){width:180px}.services th:nth-child(4){width:168px}.services th:nth-child(5){width:174px}.services th:nth-child(6){width:170px}.services th:nth-child(7){width:244px}.services th:nth-child(8){width:210px}.services th,.services td{padding:10px 9px}.services small{font-size:12px;color:var(--muted)}.review a{font-size:12px}.filters{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:18px 0}.filters label{font-size:12px;font-weight:700;display:flex;flex-direction:column;gap:3px}.filters select,.filters input,.filters button{font:inherit;font-size:14px;padding:8px 10px;color:var(--ink);border:1px solid var(--line);background:white;border-radius:5px}.filters button{cursor:pointer}.filters #count{font-size:13px;color:var(--muted);padding:8px 0}tr[hidden]{display:none!important}@media(max-width:700px){.filters{align-items:start}.filters label{min-width:135px}.services{min-width:1330px}}@media print{.filters{display:none}.services{min-width:0;table-layout:auto;font-size:8px}.services th,.services td{width:auto!important;padding:4px}.services small{font-size:8px}}
+nav .toc{display:block;padding-top:18px;padding-bottom:20px}.toc-head{font-weight:700;font-size:15px;color:var(--navy);margin-bottom:10px}.toc-head span{font-size:12px;color:var(--muted);font-weight:400;margin-left:12px}.toc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 12px}.toc-grid a{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;background:#f5f8fa;border:1px solid var(--line);border-radius:6px;line-height:1.5}.toc-grid a:hover{background:#eaf5f3}.toc-grid b{display:block;font-size:13px}.toc-grid small{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-top:3px}.toc-num{font-size:12px;color:var(--teal);font-weight:700;padding-top:1px}.coverage-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:14px 0}.barlabel{display:flex;justify-content:space-between;font-size:13px;margin-top:10px}.track{height:14px;background:#e2e9ed;border-radius:3px;overflow:hidden}.track div{height:100%;background:var(--teal)}.matrix td,.matrix th{text-align:center;padding:8px 4px}.matrix td.old{background:#e1eaf0;color:#3c586e}.matrix td.new{background:#d4efea;color:#145e5f;font-weight:700}.matrix td{border:1px solid white;background:#f2f4f5}.matrix th{border:1px solid white}.check th{min-width:115px}.services thead th{position:sticky;top:0;z-index:1}.services th:first-child,.services td:first-child{position:sticky;left:0;z-index:2;background:#edf2f5}.services th:nth-child(2),.services td:nth-child(2){position:sticky;left:42px;z-index:2;background:#fff;box-shadow:3px 0 4px #142f4610}.services th:nth-child(2){background:#e9f1f5;z-index:3}.services th:first-child{z-index:3}.services tr:nth-child(even) td:nth-child(2){background:#f8fafb}.services tr.anchor td:nth-child(2){background:#eaf5f3}.tablewrap:focus-visible{outline:2px solid var(--teal)}@media(max-width:1000px){.toc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.toc-grid{grid-template-columns:1fr 1fr;gap:6px}.toc-grid a{padding:8px;gap:5px}.toc-grid b{font-size:12px}.toc-grid small{display:none}.toc-head span{display:none}.coverage-grid{grid-template-columns:1fr}.services td:nth-child(2),.services th:nth-child(2){position:static}.services td:first-child,.services th:first-child{position:static}.services th{position:static}}@media print{.coverage-grid{grid-template-columns:1fr 1fr}.services td,.services th{position:static!important}}
+.toc-num{flex:0 0 auto;white-space:nowrap}.toc-grid a>span:nth-child(2){min-width:0}.scrollhint{margin:8px 0;color:var(--muted);font-size:12px}.tablewrap{scrollbar-color:#a7bac7 #edf2f5}
+.coverage-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.65fr)}.coverage-grid .tile{min-width:0}.coverage-matrix .matrix{min-width:490px;table-layout:fixed}.matrix th:first-child{width:52px}.matrix th{font-size:12px;vertical-align:middle;line-height:1.45}.matrix tbody th{background:#e9f1f5}.matrix-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0;color:var(--muted);font-size:11px}.matrix-legend span{display:inline-flex;align-items:center;gap:5px}.matrix-legend i{width:12px;height:12px;border:1px solid var(--line);border-radius:2px;background:#f2f4f5}.matrix-legend i.old{background:#e1eaf0}.matrix-legend i.new{background:#d4efea}.matrix-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;border-top:1px solid var(--line);padding:12px 0}.matrix-metrics span,.matrix-metrics small{display:block;font-size:12px;color:var(--muted)}.matrix-metrics b{display:block;font-size:clamp(17px,2vw,25px);line-height:1.5;color:var(--navy)}.matrix-metrics div:last-child b{color:var(--teal)}@media(max-width:1000px){.coverage-grid{grid-template-columns:1fr}}@media print{.coverage-grid{grid-template-columns:1fr}.coverage-matrix .matrix{min-width:0}}
+
+.ecpa-formula .tile{min-width:0}.fraction{display:flex;flex-direction:column;text-align:center;font-weight:700;font-size:14px;max-width:440px;margin:14px auto 6px}.fraction span{padding:8px 4px}.fraction span:first-child{border-bottom:1.5px solid var(--ink)}.ecpa-chart .matrix-legend i.old{background:#8da9bd}.ecpa-chart .matrix-legend i.new{background:var(--teal)}.ecpa-series{margin:14px 0}.ecpa-series>b{display:block;font-size:13px;margin-bottom:5px}.ecpa-bar{display:grid;grid-template-columns:40px minmax(0,1fr) 90px;align-items:center;gap:10px;margin:6px 0;font-size:12px}.ecpa-bar strong{text-align:right;font-variant-numeric:tabular-nums}.ecpa-bar .track{height:19px}.ecpa-chart .note{margin-top:10px}@media(max-width:700px){.ecpa-bar{grid-template-columns:38px minmax(0,1fr) 76px;gap:6px}.fraction{font-size:13px}}
+
+
+:root{--ink:#14243c;--navy:#14243c;--blue:#255cbd;--teal:#146d70;--muted:#687a90;--line:#dae3ee;--bg:#f5f7fa;--paper:#fff}body{font-family:var(--font);background:var(--bg);color:var(--body);font-size:15px}.sitebar{max-width:1480px;background:transparent;border:0}.sitebar a{font-size:13px}.page{max-width:1480px;padding:0 24px;margin:0 auto 50px}.page-paper{border:1px solid #e7edf5;border-radius:24px;box-shadow:0 14px 50px #192e4b0e;overflow:hidden;background:white}.article-header{background:white;border:0;color:var(--ink);padding:40px 36px 18px}.article-header h1{font-size:clamp(1.75rem,3.3vw,2.55rem)}.article-header .article-lede{color:#42536a;max-width:980px;font-weight:400}.article-header .kicker-row{margin-bottom:16px}.report-meta{color:var(--muted);font-size:12px;margin-top:16px}.inner-pad{padding:0 36px}.article-summary{max-width:none;margin:12px 0 22px;padding:20px 24px;background:#eef4fd;border:1px solid #d6e5f8;border-radius:12px}.article-summary h2{font-size:17px;border-bottom:1px solid #cbddec}.article-summary li{margin:6px 0}.report-toc{border:0;border-bottom:1px solid var(--line);background:white}.report-toc .wrap{padding:0 0 18px;max-width:none}.article-content{max-width:none;padding:16px 0 20px;font-size:15px}.article-content>section{margin:0 0 26px;padding:20px 0 26px;border:0;border-bottom:1px solid var(--line);border-radius:0;min-width:0}.article-content>section>h2{border-left:5px solid var(--blue);padding:4px 0 12px 14px;font-size:23px;margin-bottom:18px;color:var(--ink)}.article-footer{max-width:none;margin:0 36px;padding:26px 0 28px;text-align:left;background:white;border-top:1px solid #dfe3e8}.tablewrap{max-width:100%;min-width:0}.filters label{min-width:0}.filters input,.filters select{max-width:100%;min-width:0}.services{min-width:1330px}.report-toc .toc-grid a{color:var(--ink)}.skip-link{z-index:10}.article-content .tablewrap:focus-visible{outline-offset:2px}
+@media(max-width:700px){.page{padding:0 10px;margin-bottom:28px}.article-header{padding:26px 18px 14px}.inner-pad{padding:0 15px}.article-content>section{padding:16px 0 24px}.article-content>section>h2{font-size:20px}.article-summary{padding:15px;margin:12px 0 18px}.article-footer{margin:0 15px}.report-toc .toc-grid{grid-template-columns:1fr 1fr}.article-header .article-lede{font-size:15px}.services{min-width:0;display:block;width:100%;table-layout:auto}.services thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.services tbody,.services tr,.services td{display:block;width:100%!important;position:static!important}.services tbody tr{padding:10px 12px 14px;border-bottom:2px solid var(--line)}.services tbody tr[hidden]{display:none!important}.services tbody td{padding:8px 0!important;border-bottom:1px solid #e5ebf0;text-align:left!important;box-shadow:none!important;background:transparent!important;overflow-wrap:anywhere}.services td::before{content:attr(data-label);display:block;font-weight:700;color:var(--muted);font-size:11px;margin-bottom:3px}.services td:first-child{padding-bottom:0!important;border:0;font-size:12px}.services td:first-child::before{display:inline;margin-right:8px}.services td:nth-child(2){font-size:16px}.services td:last-child{border:0}.services td small{white-space:normal}.article-content .filters{display:grid;grid-template-columns:1fr;gap:8px}.article-content .filters label{width:100%}.article-content .filters button{width:100%}.article-content .filters #count{padding:0}.coverage-grid{grid-template-columns:minmax(0,1fr)!important}.tablewrap{overflow-x:auto}.report-toc .toc-grid a{min-width:0}.scrollhint{font-size:12px}}
+@media print{.page{max-width:none;padding:0}.page-paper{border:0;box-shadow:none}.inner-pad{padding:0}.article-header{padding:0}.article-footer{margin:0}.article-summary{break-inside:avoid}.article-content>section{border:0}.services{display:table;min-width:0}.services thead{display:table-header-group;position:static;clip-path:none;width:auto;height:auto}.services tbody{display:table-row-group}.services tr{display:table-row}.services td{display:table-cell;width:auto!important}.services td::before{display:none}}
+</style><meta content="外部集客を検討する際の実務参考資料。IT部門に限らず、経営層、事業・業務部門、管理部門に向けた国内20サービスの会員基盤、得意領域、費用、公開利用事例を比較し、利用目的の設定から成果の評価までの考え方を紹介します。" name="description"/><meta content="#14243c" name="theme-color"/><meta content="article" property="og:type"/><meta content="BtoBセミナー集客・リード獲得支援サービス比較" property="og:title"/><meta content="外部集客を検討する際の実務参考資料。IT部門に限らず、経営層、事業・業務部門、管理部門に向けた国内20サービスの会員基盤、得意領域、費用、公開利用事例を比較し、利用目的の設定から成果の評価までの考え方を紹介します。" property="og:description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "BtoBセミナー集客・リード獲得支援サービス比較", "description": "外部集客を検討する際の実務参考資料。IT部門に限らず、経営層、事業・業務部門、管理部門に向けた国内20サービスの会員基盤、得意領域、費用、公開利用事例を比較し、利用目的の設定から成果の評価までの考え方を紹介します。", "inLanguage": "ja", "dateModified": "2026-12-08", "version": "1.2"}</script></head><body>
+
+<a class="skip-link" href="#main">本文へ移動</a><nav aria-label="MAPS" class="sitebar"><a class="sitebar-brand" href="./b2b_map.html"><span aria-hidden="true"></span>MAPS</a><span class="sitebar-descriptor">B2B MARKETING / INSIGHTS</span></nav><main class="page" id="main"><div class="page-paper"><header class="article-header"><div class="kicker-row"><span class="kicker">Editorial Insight</span><span>読了目安：約24分</span><span>v1.2</span></div><h1>BtoBセミナー集客・リード獲得支援サービス比較</h1><p class="article-lede">外部集客を検討する際の実務参考資料。IT部門に限らず、経営層、事業・業務部門、管理部門に向けた国内20サービスの会員基盤、得意領域、費用、公開利用事例を比較し、利用目的の設定から成果の評価までの考え方を紹介します。</p><p class="report-meta">2026年12月8日更新　｜　国内20サービス　｜　公開情報に基づく比較</p></header><div class="inner-pad"><section aria-labelledby="summary-title" class="article-summary"><h2 id="summary-title">この記事の要点</h2><ul class="summary-list"><li>国内20サービスを、会員基盤・得意領域・費用・公開利用事例から比較する。</li><li>自社に不足する企業・部門・Buying Groupへの接点を踏まえ、外部チャネルを選ぶ。</li><li>利用前に定量・定性目標と評価方法を設定し、利用後はその目標に対して成果を評価する。</li><li>新規リード獲得施策では、CPAに加え、筆者独自の定義によるeCPAも費用効率の評価に活用できる。</li></ul></section><nav aria-label="目次" class="report-toc"><div class="wrap toc"><div class="toc-head">目次 <span>知りたい内容から参照できます</span></div><div class="toc-grid"><a href="#market"><span class="toc-num">01</span><span><b>主要サービス比較一覧</b><small>会員基盤・得意領域・費用・公開事例</small></span></a><a href="#use"><span class="toc-num">02</span><span><b>対象部門・業務別の候補</b><small>IT、経営、金融、製造、管理部門など</small></span></a><a href="#model"><span class="toc-num">03</span><span><b>外部サービスの価値</b><small>会員基盤と自社の顧客接点</small></span></a><a href="#goals"><span class="toc-num">04</span><span><b>目標の事前設定と成果の評価</b><small>企業・部門・Buying Groupのカバレッジ</small></span></a><a href="#cost"><span class="toc-num">05</span><span><b>アクティビティの費用対効果</b><small>CPA・eCPAによる新規リード獲得の評価</small></span></a><a href="#check"><span class="toc-num">06</span><span><b>利用前の確認事項</b><small>集客条件・課金・データ利用・獲得後の活動</small></span></a><a href="#feedback"><span class="toc-num">07</span><span><b>利用実績と評価結果の共有</b><small>事前宣言・結果・次回の判断</small></span></a><a href="#sources"><span class="toc-num">08</span><span><b>参照情報・調査範囲</b><small>各社公開情報と比較上の制約</small></span></a></div></div></nav><article class="article-content"><section id="market"><h2><span>01</span>主要サービス比較一覧</h2><p>国内20サービスを掲載しています。前半14件は総合型・IT系などを中心に、知名度や公開実績を参考にした掲載順です。後半6件は業界・職種特化型のサービスです。全20件の市場シェアや成果の優劣を示すランキングではありません。対象領域・料金の確認状況・キーワードで絞り込めます。</p><div class="filters"><label>対象領域<select id="category"><option value="">すべて</option><option>IT専門</option><option>IT・経営</option><option>経営・事業</option><option>中小・バックオフィス</option><option>幅広い層</option><option>金融・保険</option><option>カード・決済</option><option>製造・現場</option><option>物流・SCM</option><option>管理部門</option></select></label><label>料金の確認状況<select id="price"><option value="">すべて</option><option value="申込課金">申込・件数単価を公開</option><option value="見積">個別見積もり中心</option><option value="協賛価格">協賛・イベント価格を公開</option></select></label><label>サービス名・キーワード<input id="search" placeholder="例：保険、品質、ITmedia" type="search"/></label><button id="reset" type="button">解除</button><span aria-live="polite" id="count">20件表示</span></div><p class="note">対象領域は比較のための分類で、各社の対応範囲を限定するものではありません。複数領域に該当する媒体もあります。キーワード検索では表全体を検索できます。料金は公開条件を基にした50件の単純試算（税別、オプション等を含まず）を基本とし、協賛・イベントの公開価格は別に記載。「公開利用者の評価は未確認」は、評価が悪いという意味ではありません。 公開事例の多くは提供会社が選定・掲載したもので、独立した第三者の口コミや平均的な成果を示すものではありません。</p><p class="scrollhint">表が画面に収まらない場合は、左右にスクロールしてすべての項目を確認できます。</p><div aria-label="サービス比較表（横スクロール可能）" class="tablewrap" tabindex="0"><table class="services"><thead><tr><th>No.</th><th>サービス</th><th>会員基盤・公表実績</th><th>主な対象・特徴</th><th>集客・イベント支援</th><th>公開料金・課金方式</th><th>公開事例・利用者の声</th><th>利用時の確認ポイント</th></tr></thead><tbody>
+<tr data-category="経営・事業" data-price="申込課金"><td data-label="No.">1</td><td data-label="サービス"><a class="svc" href="https://marketing.nikkei.com/media/web/prices/event/">日経BizGate</a><span class="sub">日本経済新聞社</span></td><td data-label="会員基盤・公表実績">日経電子版のユーザーを中心とした集客基盤</td><td data-label="主な対象・特徴">経営・事業課題、法人向けビジネスイベント</td><td data-label="集客・イベント支援">自社イベントへの集客、日経のイベント企画支援</td><td data-label="公開料金・課金方式">15,000円～／申込<br/><small>50件：75万円～</small> <a class="src" href="#s1">[1]</a></td><td class="review" data-label="公開事例・利用者の声">公開利用者の評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">経営層・事業部門の集客に向く可能性。対象役職の指定、最低発注条件を確認。</td></tr>
+<tr data-category="IT・経営|製造・現場" data-price="見積"><td data-label="No.">2</td><td data-label="サービス"><a class="svc" href="https://www.nikkeibpm.co.jp/campaign/seminar.html">日経BP</a><span class="sub">日経BPマーケティング等</span></td><td data-label="会員基盤・公表実績">約1,000万人の顧客DB<br/>年間約1,000イベント</td><td data-label="主な対象・特徴">経営・IT・技術など専門メディアの読者</td><td data-label="集客・イベント支援">企画・集客・運営、属性指定メール、イベント協賛等</td><td data-label="公開料金・課金方式">個別見積もり <a class="src" href="#s2">[2]</a></td><td class="review" data-label="公開事例・利用者の声">公式事例：専門誌読者へのDMと提携先を活用した集客事例あり。IT案件の成果は未確認。 <a href="https://www.nikkeibpm.co.jp/campaign/seminar.html">事例</a></td><td class="caution" data-label="利用時の確認ポイント">媒体ごとに読者層が異なる。集客のみの価格と対象媒体を確認。</td></tr>
+<tr data-category="IT専門|製造・現場" data-price="見積"><td data-label="No.">3</td><td data-label="サービス"><a class="svc" href="https://promotion.itmedia.co.jp/service/event/seminar_promotion">ITmedia</a><span class="sub">アイティメディア</span></td><td data-label="会員基盤・公表実績">会員約182万人超（集客サービス掲載値）</td><td data-label="主な対象・特徴">企業IT、技術、IT製品選定層。複数専門媒体を活用<br/>MONOist：製造業の設計・開発・生産・工場関連の読者（会員の約7割が製造業従事者）。 <a class="src" href="#s21">[21]</a></td><td data-label="集客・イベント支援">申込課金、クリック保証、ターゲティングメール</td><td data-label="公開料金・課金方式">集客：個別見積もり<br/><small>資料等のリード獲得は4,000円～／件（別メニュー）</small> <a class="src" href="#s3">[3]</a></td><td class="review" data-label="公開事例・利用者の声">公開利用者の評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">20以上の専門媒体から選択可能。申込課金とクリック保証を混同しない。資料DL型は別サービス。</td></tr>
+<tr data-category="IT・経営|金融・保険" data-price="見積"><td data-label="No.">4</td><td data-label="サービス"><a class="svc" href="https://www.sbbit.jp/article/team/teamservice">ビジネス＋IT</a><span class="sub">SBクリエイティブ</span></td><td data-label="会員基盤・公表実績">プレミアム会員30万人<br/>リーチ250万人<br/>年間集客1,000本以上</td><td data-label="主な対象・特徴">IT部門・経営・部門責任者。FinTech Journalも展開<br/>FinTech Journalも展開。金融業務・ビジネス領域は媒体別に確認。</td><td data-label="集客・イベント支援">保証型集客、企画・配信、記事・資料によるリード獲得</td><td data-label="公開料金・課金方式">個別見積もり <a class="src" href="#s4">[4]</a></td><td class="review" data-label="公開事例・利用者の声">公開利用者の評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">ITと経営を横断。金融向けにはFinTech Journalも候補。保証の対象と除外条件を確認。</td></tr>
+<tr data-category="IT専門|製造・現場" data-price="申込課金"><td data-label="No.">5</td><td data-label="サービス"><a class="svc" href="https://majisemi.com/service/">マジセミ</a></td><td data-label="会員基盤・公表実績">独自リスト25万件<br/>年間1,400回以上の開催支援、参加者6万人以上</td><td data-label="主な対象・特徴">IT・製造業DX<br/>製造業DXも対象。生産・品質等の職種別リーチは要確認。</td><td data-label="集客・イベント支援">企画・集客・運営、開催後フォロー（プランによる）</td><td data-label="公開料金・課金方式">14,500円／申込（単発）<br/><small>50件：72.5万円<br/>月額12万円～（継続用）</small> <a class="src" href="#s5">[5]</a></td><td class="review" data-label="公開事例・利用者の声">公式・テンダ：24回で1,286リード、約6割が新規。担当者は運営負担の軽減にも言及。 <a href="https://majisemi.com/service/blog/casestudy/7290/">事例</a></td><td class="caution" data-label="利用時の確認ポイント">単発の募集設定は原則20名以上。欠席・キャンセルも原則課金、件数保証ではない。自社専用枠の申込は課金対象外。</td></tr>
+<tr data-category="IT専門" data-price="見積"><td data-label="No.">6</td><td data-label="サービス"><a class="svc" href="https://ad-lp.news.mynavi.jp/">TECH＋</a><span class="sub">マイナビ</span></td><td data-label="会員基盤・公表実績">累計イベント開催1,000回以上<br/>自社会員・提携媒体等を活用</td><td data-label="主な対象・特徴">企業IT・DX</td><td data-label="集客・イベント支援">企業主催イベントの集客・運営、協賛、集客のみも相談可</td><td data-label="公開料金・課金方式">個別見積もり <a class="src" href="#s6">[6]</a></td><td class="review" data-label="公開事例・利用者の声">公式・SmartHR：通常の3倍以上の商談成立と紹介。比較条件は事例本文を参照。 <a href="https://ad-lp.news.mynavi.jp/case/seminar02/">事例</a></td><td class="caution" data-label="利用時の確認ポイント">集客のみと企画・協賛は別メニュー。提携媒体経由の内訳、単発料金を確認。</td></tr>
+<tr data-category="経営・事業" data-price="申込課金"><td data-label="No.">7</td><td data-label="サービス"><a class="svc" href="https://biz-study.com/authorities">ビズスタ</a></td><td data-label="会員基盤・公表実績">累計登録35万人以上<br/>中堅・大企業約7割以上、課長・部長職以上約6割以上（2026年10月）</td><td data-label="主な対象・特徴">中堅・大企業のビジネスリーダー、AI・DX関連</td><td data-label="集客・イベント支援">申込課金、条件付き件数保証、自社LPへの直接送客</td><td data-label="公開料金・課金方式">8,000円～／件（目安）<br/><small>50件：40万円～</small> <a class="src" href="#s7">[7]</a></td><td class="review" data-label="公開事例・利用者の声">公式：1イベントで1万名以上の集客実績を紹介。個別顧客の独立評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">講演者招聘・自社LPへの送客も相談可。規模・役職条件に応じた見積もりを確認。</td></tr>
+<tr data-category="経営・事業" data-price="見積"><td data-label="No.">8</td><td data-label="サービス"><a class="svc" href="https://www.jbpress.co.jp/list/promotion/seminar">JBpress</a></td><td data-label="会員基盤・公表実績">キーパーソンDB27万件超<br/>2020年以降500回超、延べ参加50万人以上</td><td data-label="主な対象・特徴">企業変革・DX。セミナー参加者の部長以上約50%</td><td data-label="集客・イベント支援">単独開催、複数協賛型、企画・集客・運営</td><td data-label="公開料金・課金方式">単独開催：見積<br/><small>協賛講演：300～350万円、想定1,000リード（案件別）</small> <a class="src" href="#s8">[8]</a></td><td class="review" data-label="公開事例・利用者の声">公式開催事例：SAPジャパン、アサナジャパン等。商談・受注成果は未確認。 <a href="https://www.jbpress.co.jp/list/promotion/seminar/">事例</a></td><td class="caution" data-label="利用時の確認ポイント">協賛で得る全登録者と自社講演視聴者を区別。単独開催・協賛の条件は異なる。</td></tr>
+<tr data-category="幅広い層" data-price="申込課金"><td data-label="No.">9</td><td data-label="サービス"><a class="svc" href="https://services.peatix.com/ja/event-promotion/corporate-plan">Peatix</a></td><td data-label="会員基盤・公表実績">直近1年のビジネスセミナー申込者100万人</td><td data-label="主な対象・特徴">類似イベントへの申込履歴を活用</td><td data-label="集客・イベント支援">メール告知、成果報酬型集客</td><td data-label="公開料金・課金方式">10,000～20,000円／申込<br/><small>50件：50～100万円<br/>メール告知：11万円～</small> <a class="src" href="#s9">[9]</a></td><td class="review" data-label="公開事例・利用者の声">公式・マネーフォワード：対応の速さと集客の安定性を評価。利用企業アンケート満足度87.5%（回答32社）。 <a href="https://services.peatix.com/ja/event-promotion/corporate-plan">事例</a></td><td class="caution" data-label="利用時の確認ポイント">契約期間なし、イベント単位で利用可。類似イベント申込履歴が基盤。法人・役職指定の可否を確認。</td></tr>
+<tr data-category="IT専門" data-price="見積"><td data-label="No.">10</td><td data-label="サービス"><a class="svc" href="https://enterprisezine.jp/">EnterpriseZine</a><span class="sub">翔泳社</span></td><td data-label="会員基盤・公表実績">会員26万人以上（媒体情報、2025年3月）</td><td data-label="主な対象・特徴">企業IT・データ活用・セキュリティ等</td><td data-label="集客・イベント支援">メール広告、専門イベント協賛等</td><td data-label="公開料金・課金方式">メール広告等、個別見積もり <a class="src" href="#s10">[10]</a></td><td class="review" data-label="公開事例・利用者の声">公開利用者の評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">専門テーマに適合しやすい候補。自社開催イベントの集客のみを受託するか確認。</td></tr>
+<tr data-category="中小・バックオフィス|管理部門" data-price="申込課金"><td data-label="No.">11</td><td data-label="サービス"><a class="svc" href="https://www.bizocean.jp/lp/insertion/seminar_2306/">bizocean</a></td><td data-label="会員基盤・公表実績">会員388万人以上（2026年5月末）<br/>約75%が従業員100名未満（集客ページ掲載値）</td><td data-label="主な対象・特徴">中小企業、バックオフィス</td><td data-label="集客・イベント支援">成果報酬型集客、資料掲載、メール広告</td><td data-label="公開料金・課金方式">15,000円／件<br/><small>50件：75万円</small> <a class="src" href="#s11">[11]</a></td><td class="review" data-label="公開事例・利用者の声">公開利用者の評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">中小企業比率が高い。大企業向けの場合は対象規模別の配信可能人数を確認。</td></tr>
+<tr data-category="経営・事業" data-price="見積"><td data-label="No.">12</td><td data-label="サービス"><a class="svc" href="https://www.b-forum.net/corporate/">ビジネス・フォーラム事務局</a></td><td data-label="会員基盤・公表実績">年間イベント開催200本以上</td><td data-label="主な対象・特徴">経営層・部門責任者。特定企業を指定した招待も可能</td><td data-label="集客・イベント支援">完全招待制ラウンドテーブル、イベント企画・運営</td><td data-label="公開料金・課金方式">個別見積もり <a class="src" href="#s12">[12]</a></td><td class="review" data-label="公開事例・利用者の声">公式：個別企業指定の招待制イベントを案内。利用者の評価・成果数値は未確認。</td><td class="caution" data-label="利用時の確認ポイント">少人数の意思決定層との接点向け。大量リードの獲得とは目的が異なる。</td></tr>
+<tr data-category="幅広い層" data-price="申込課金"><td data-label="No.">13</td><td data-label="サービス"><a class="svc" href="https://malnage.jp/">まるなげセミナー</a></td><td data-label="会員基盤・公表実績">会員約10万人<br/>累計開催支援3,900回以上</td><td data-label="主な対象・特徴">幅広い業種・職種、法人・個人</td><td data-label="集客・イベント支援">自社開催セミナーへの申込課金型集客</td><td data-label="公開料金・課金方式">5,000円～／申込<br/><small>50件：25万円～</small> <a class="src" href="#s13">[13]</a></td><td class="review" data-label="公開事例・利用者の声">公式事例：外注・業務委託管理研修で21回登壇、37社（個人事業主含む）が導入。旧契約条件の事例。 <a href="https://malnage.jp/case/20250106-2/">事例</a></td><td class="caution" data-label="利用時の確認ポイント">BtoB・BtoC双方を対象。参加者ではなく申込者への課金を公式現行ページで確認。企業属性・重複条件を要確認。</td></tr>
+<tr data-category="中小・バックオフィス" data-price="見積"><td data-label="No.">14</td><td data-label="サービス"><a class="svc" href="https://wizbiz.jp/about/published/">WizBiz</a></td><td data-label="会員基盤・公表実績">経営者層20万人への告知を掲げる<br/>年間26,000人以上の集客</td><td data-label="主な対象・特徴">経営者・経営幹部向け</td><td data-label="集客・イベント支援">成果報酬型セミナー集客</td><td data-label="公開料金・課金方式">個別見積もり <a class="src" href="#s14">[14]</a></td><td class="review" data-label="公開事例・利用者の声">公開利用者の評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">中小企業経営者向けの候補。エンタープライズの部門責任者を狙う場合は対象者数を確認。</td></tr>
+<tr data-category="金融・保険" data-price="申込課金"><td data-label="No.">15</td><td data-label="サービス"><a class="svc" href="https://service.seminar-info.jp/attractingcustomerssupport">セミナーインフォ</a><span class="sub">株式会社セミナーインフォ<br/>業界・職種特化型</span></td><td data-label="会員基盤・公表実績">金融業界アクティブユーザー2.8万人超、課長職以上約8割、金融向けセミナー累計5,000回以上（自社公表） <a class="src" href="#s15">[15]</a></td><td data-label="主な対象・特徴">金融・保険・証券。業界・部署・役職を指定可能。リスク管理など業務部門も対象に相談可。</td><td data-label="集客・イベント支援">保証型集客、単独イベント、協賛イベント・展示会</td><td data-label="公開料金・課金方式">20,000～40,000円／リード。50件：100～200万円（保証型集客）。 <a class="src" href="#s15">[15]</a></td><td class="review" data-label="公開事例・利用者の声">独立した利用者評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">保険金支払・査定などの細分化した部門の配信可能人数、保証条件を確認。</td></tr><tr data-category="金融・保険" data-price="見積"><td data-label="No.">16</td><td data-label="サービス"><a class="svc" href="https://fitinfo.nikkin.co.jp/seminar/fit-forum/">FITフォーラム</a><span class="sub">日本金融通信社（ニッキン）<br/>業界・職種特化型</span></td><td data-label="会員基盤・公表実績">金融業界の専門ネットワーク。比較可能な会員数は未確認。 <a class="src" href="#s16">[16]</a></td><td data-label="主な対象・特徴">金融機関の専門部署。テーマ特化型の少人数セミナー。</td><td data-label="集客・イベント支援">企画・集客・運営・リード還元、対面交流</td><td data-label="公開料金・課金方式">個別見積もり。公開ページで単価未確認。 <a class="src" href="#s16">[16]</a></td><td class="review" data-label="公開事例・利用者の声">独立した利用者評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">銀行以外の業態、対象業務部門・役職、リード還元条件を確認。</td></tr><tr data-category="カード・決済|金融・保険" data-price="協賛価格"><td data-label="No.">17</td><td data-label="サービス"><a class="svc" href="https://paymentnavi.com/seminar">ペイメントナビ</a><span class="sub">TIプランニング<br/>業界・職種特化型</span></td><td data-label="会員基盤・公表実績">カード・決済専門メディア。2026年秋フォーラムは約200名の参加を想定（実績値ではない）。 <a class="src" href="#s17">[17]</a></td><td data-label="主な対象・特徴">カード会社、決済事業者、加盟店。決済事業・不正対策・セキュリティ等。</td><td data-label="集客・イベント支援">スポンサー型セミナーの企画・運営・集客、受講者情報提供</td><td data-label="公開料金・課金方式">2026年秋の協賛募集例：49.5万円（税込）／講演枠・名簿・採録込み。申込単価ではない。 <a class="src" href="#s17">[17]</a></td><td class="review" data-label="公開事例・利用者の声">2026年秋イベントの協賛企業にAdyen Japan、タレスDISジャパン等（利用者の評価ではない）。</td><td class="caution" data-label="利用時の確認ポイント">審査・債権管理など決済以外のクレジット業務へのリーチは要確認。参加者属性・許諾範囲も確認。</td></tr><tr data-category="製造・現場" data-price="見積"><td data-label="No.">18</td><td data-label="サービス"><a class="svc" href="https://nikkan-cp-master.nikkan.co.jp/p/adguide">日刊工業新聞社</a><span class="sub">日刊工業新聞社<br/>業界・職種特化型</span></td><td data-label="会員基盤・公表実績">メルマガ「かわら版」総配信数約23万件（会員数とは異なる）。 <a class="src" href="#s18">[18]</a></td><td data-label="主な対象・特徴">製造業の経営層・工場管理・設計・技術者。業種・職種等によるメール配信の絞り込み。</td><td data-label="集客・イベント支援">リード獲得型ウェビナー（単独・協賛）、ターゲティングメール</td><td data-label="公開料金・課金方式">個別見積もり。ウェビナー単価未確認。 <a class="src" href="#s18">[18]</a></td><td class="review" data-label="公開事例・利用者の声">独立した利用者評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">生産管理、品質保証、調達等の職種ごとの配信可能人数を確認。</td></tr><tr data-category="物流・SCM|製造・現場" data-price="見積"><td data-label="No.">19</td><td data-label="サービス"><a class="svc" href="https://www.logi-today.com/1024336">LOGISTICS TODAY</a><span class="sub">LOGISTICS TODAY<br/>業界・職種特化型</span></td><td data-label="会員基盤・公表実績">物流専門メディア。2026年12月の共催イベント例：定員200名（実参加数ではない）。 <a class="src" href="#s19">[19]</a></td><td data-label="主な対象・特徴">物流事業者・荷主企業の物流管理、受発注、倉庫・店舗運営、現場責任者等。</td><td data-label="集客・イベント支援">共催セミナー・集客協力の実績あり。個別の受託条件は要確認。</td><td data-label="公開料金・課金方式">公開料金未確認。共催・集客条件を問い合わせ。 <a class="src" href="#s19">[19]</a></td><td class="review" data-label="公開事例・利用者の声">LINE WORKSとの共催、MONOist主催イベントへの集客協力を確認（評価ではない）。</td><td class="caution" data-label="利用時の確認ポイント">主催・共催・集客のみの選択可否、参加者情報提供条件を確認。</td></tr><tr data-category="管理部門|中小・バックオフィス" data-price="見積"><td data-label="No.">20</td><td data-label="サービス"><a class="svc" href="https://www.manegy.com/ad/">Manegy（マネジー）</a><span class="sub">株式会社MS-Japan<br/>業界・職種特化型</span></td><td data-label="会員基盤・公表実績">MS-Japan ID約17.2万人、Manegy月間UU約65万（2026年自社公表）。 <a class="src" href="#s20">[20]</a></td><td data-label="主な対象・特徴">経理・財務、人事、総務、法務、経営企画、士業。</td><td data-label="集客・イベント支援">セミナー集客、単独イベント、協賛、成果報酬型資料DL等。</td><td data-label="公開料金・課金方式">セミナー集客単価は未確認。別メニューのManegy toBは月額予算上限10万円～でスポット利用可。 <a class="src" href="#s20">[20]</a></td><td class="review" data-label="公開事例・利用者の声">独立した利用者評価は未確認。</td><td class="caution" data-label="利用時の確認ポイント">セミナー集客と資料DLの料金を区別。職種別の件数、ギフト券等の条件を確認。</td></tr></tbody></table></div><p class="note" style="margin-top:12px">※ 会員数・累計登録者・リーチ可能人数・一定期間内の申込者・延べ参加者は定義が異なります。各社が公表する集計時点も揃っていないため、同一指標として比較していません。日経系サービスを含め、媒体間で会員が重複する可能性があります。料金は公表された目安・最低単価で、契約条件やターゲットによって異なります。記載のない料金・保証条件は問い合わせが必要です。 公開事例の多くは提供会社が選定・掲載したもので、独立した第三者の口コミや平均的な成果を示すものではありません。</p><p class="note">利用者の声は提供会社が公開した導入事例・アンケートです。独立した第三者による発注者の口コミは今回の公開情報調査で十分に得られず、星評価や口コミ順位は設けていません。掲載事例は平均的な成果や再現性を保証するものではありません。 公開事例の多くは提供会社が選定・掲載したもので、独立した第三者の口コミや平均的な成果を示すものではありません。</p></section><section id="use"><h2><span>02</span>対象部門・業務に応じた比較候補</h2><p>ITソリューションを販売する場合でも、顧客企業の情報システム部門だけが対象とは限りません。事業部門（LOB：Line of Business）や業界固有の業務を担う部門が、課題の当事者や導入の起点となることがあります。経理・人事などの管理部門も、別の接点として考える必要があります。</p><p class="rule">同じ業界でも、IT部門、事業責任者、現場の業務責任者が普段利用する情報媒体は異なる場合があります。媒体を選ぶ際は、対象企業だけでなく、対象部門・業務・役職まで具体化します。</p><div class="tablewrap"><table><thead><tr><th>対象部門・業務の例</th><th>比較候補（順不同）</th><th>テーマ例・確認事項</th></tr></thead><tbody><tr><td>情報システム・IT基盤・セキュリティ</td><td>ITmedia、ビジネス＋IT、マジセミ、TECH＋、日経BP、EnterpriseZine</td><td>クラウド、ネットワーク、データ基盤等</td></tr><tr><td>経営層・事業責任者</td><td>日経BizGate、ビズスタ、JBpress、日経BP、ビジネス・フォーラム事務局</td><td>経営アジェンダ、事業変革、AI投資</td></tr><tr><td>保険業務：契約管理・保険金支払・査定</td><td>セミナーインフォ、ビジネス＋IT（FinTech Journal）、JBpress</td><td>支払業務の効率化、品質向上。該当業務の担当者へのリーチを確認。</td></tr><tr><td>クレジット・決済：事業企画・審査・不正対策・債権管理</td><td>ペイメントナビ、セミナーインフォ、ビジネス＋IT（FinTech Journal）</td><td>決済不正対策、審査業務、業務プロセス改善。カード決済と信用供与・債権管理は分けて確認。</td></tr><tr><td>銀行等：営業企画・事務・リスク管理</td><td>セミナーインフォ、FITフォーラム、ビジネス＋IT（FinTech Journal）</td><td>金融業務の高度化、リスク管理、事務プロセス</td></tr><tr><td>製造業：生産管理・工場運営・品質・設計・調達</td><td>日刊工業新聞社、ITmedia（MONOist）、日経BP、マジセミ</td><td>生産計画、品質管理、現場DX、サプライチェーン。職種別の会員属性を確認。</td></tr><tr><td>物流・SCM：物流企画・倉庫・受発注・配送</td><td>LOGISTICS TODAY、ITmedia（MONOist）、日刊工業新聞社</td><td>物流効率化、在庫・配送管理、現場の業務改善</td></tr><tr><td>管理部門：経理・財務・人事・総務・法務</td><td>Manegy、bizocean、ビズスタ、JBpress</td><td>ERP、会計、契約管理、人事業務、業務効率化</td></tr><tr><td>特定企業・部門の意思決定層</td><td>ビジネス・フォーラム事務局、JBpress、日経BP、セミナーインフォ（金融）</td><td>招待制ラウンドテーブル。対象企業と役職の指定可否を確認。</td></tr></tbody></table></div><p class="note">候補は公開情報に基づく検討先であり、例示したすべての部門へのリーチが保証されているわけではありません。対象条件に合う配信可能人数、自社の既存接点との重複、個別施策の条件を確認してください。金融・製造・管理部門などを中心に調査したもので、全業界を網羅する一覧ではありません。</p></section><section id="model"><h2><span>03</span>各社の会員基盤と外部チャネルの価値</h2><p class="lead">外部集客サービスを検討する理由の一つは、自社のハウスリストだけでは接点を持ちにくい顧客層にアプローチできることです。</p><p>各社は、専門メディアの記事、メールマガジン、セミナー、資料ダウンロードなどを通じて読者・会員との接点を築いています。そこで得た会員属性や行動履歴、メディアの発信力を活用し、セミナー集客、広告、リード獲得、イベント協賛などのサービスを企業に提供しています。サービスによっては提携媒体や広告ネットワークも利用します。</p><div aria-label="外部集客サービスの仕組み" class="flow"><div class="stage"><b>会員との接点を築く</b><small>専門記事・メルマガ<br/>イベント・資料ダウンロード</small></div><div aria-hidden="true" class="arrow">→</div><div class="stage"><b>会員基盤を活用する</b><small>所属企業・部門・役職などの属性<br/>閲覧・参加申込などの行動履歴</small></div><div aria-hidden="true" class="arrow">→</div><div class="stage"><b>企業向けサービスとして提供</b><small>セミナー集客・広告・資料DL<br/>協賛イベント・個別招待</small></div></div><p class="note">上図は各社の公開サービスから共通する仕組みを模式化したものです。すべての事業者が同じ属性・行動データを保有しているわけではなく、会員データベース自体を販売することと、会員への告知や申込者情報の提供は異なります。</p><div class="rule"><p>比較する際には、会員数の多さだけでなく、自社がまだ接点を持てていない業界・企業・部門・役職のうち、事業上必要な顧客層にどれだけ届くのかを確認します。</p></div></section><section id="goals"><h2><span>04</span>利用目的・目標の事前設定と成果の評価</h2>
+<p class="lead">利用前に、何を実現するための投資なのか、何を目標とし、どう測るのかを明確にする。</p>
+<p>リードの目標件数を補うこと自体が悪いわけではありません。ただし、件数を満たすことだけが目的になると、事業に必要な顧客接点が増えたのか、次の活動につながったのかを判断できません。獲得件数だけでなく、自社が既に保有する顧客接点の状況を踏まえて、期待する変化を定めます。</p>
+<div class="flow"><div class="stage"><b>利用前：目的と評価方法を宣言</b><small>対象顧客・現状・投資額・定量／定性目標・測定方法・獲得後の活動</small></div><div class="arrow">→</div><div class="stage"><b>利用・測定</b><small>対象条件と獲得経路を識別し、重複や適合性を確認。必要な対話やフォローを実施</small></div><div class="arrow">→</div><div class="stage"><b>利用後：事前目標に対して評価</b><small>実績・目標との差・理由・得られた知見・次回の投資判断</small></div></div>
+<h3>利用目的別の目標と評価方法（例）</h3><p class="note">数値は説明用の仮定です。目的に適した指標を選び、すべての指標を一律に求めるものではありません。</p>
+<div class="tablewrap"><table class="check"><thead><tr><th>利用目的</th><th>事前に設定する目標の例</th><th>評価方法・判断の根拠</th></tr></thead><tbody>
+<tr><td>企業カバレッジの拡大</td><td>ターゲット100社の接点保有率を40%から55%に引き上げる。</td><td>利用前後の対象企業のうち、有効な接点を1件以上持つ企業数・割合を比較。新たに接点を持った企業も特定する。</td></tr>
+<tr><td>企業内カバレッジの拡大</td><td>既存接点のある20社のうち10社で、未接点の対象部門との接点を獲得する。</td><td>対象企業×必要部門の接点保有状況を比較し、新たに接点を持った企業数・部門数を確認する。</td></tr>
+<tr><td>Buying Groupへの接点拡大</td><td>重点10社のうち5社で、未接点の業務責任者または経済的意思決定者と接点を持つ。</td><td>商材・購買課題ごとに定義した役割と接点の保有状況を比較。役職名だけで役割を断定せず、対話等で確認する。</td></tr>
+<tr><td>特定業界・業務部門へのリーチ</td><td>保険金支払・査定部門の自社未保有リードを30名獲得する。</td><td>対象業務への適合性を確認し、重複を除いた有効リード数とeCPA（有効リード獲得単価）を算出する。eCPAの定義は<a href="#cost">第5章</a>を参照。</td></tr>
+<tr><td>休眠顧客との関係再構築</td><td>一定期間接点のなかった対象10社と再び対話する。</td><td>休眠の定義を事前に定め、対話を再開できた企業数と対話内容を確認する。</td></tr>
+<tr><td>新規市場の探索・課題仮説の検証</td><td>業務責任者10名と対話し、事前に設定した課題仮説を検証する。</td><td>対話数と発言・事例を根拠に、仮説ごとに支持・反証・未検証を判定する。</td></tr>
+<tr><td>提供価値・訴求の検証</td><td>対象顧客が価値を感じる点と導入上の懸念を明らかにする。</td><td>あらかじめ設定した質問・判定基準に沿って、回答、具体的な反応、懸念を記録する。</td></tr>
+<tr><td>商談・案件創出</td><td>SQLを5件、パイプラインを3,000万円創出する。</td><td>自社のSQL定義、案件金額の算定方法、施策への帰属条件を事前に定め、SQL数・獲得単価・案件金額を確認する。</td></tr>
+</tbody></table></div>
+<h3>企業カバレッジと企業内カバレッジの評価例</h3>
+<div class="coverage-grid"><div class="tile"><h3>企業カバレッジ</h3><p class="note">対象100社のうち有効な接点がある企業の割合</p><div class="barlabel">利用前 <b>40社 / 40%</b></div><div class="track"><div style="width:40%"></div></div><div class="barlabel">事前目標 <b>55社 / 55%</b></div><div class="track"><div style="width:55%;background:#7b98ac"></div></div><div class="barlabel">利用後 <b>58社 / 58%</b></div><div class="track"><div style="width:58%"></div></div><p class="note" style="margin-top:12px">増加18社 ÷ 目標増加15社＝120%。対象企業の母集団と有効な接点の定義を固定したモデルケースです。</p></div>
+<div class="tile coverage-matrix"><h3>企業内カバレッジの拡大イメージ</h3><p class="note">製造業5社を想定したモデルケース（対象企業5社 × 接点を持つべき5部門）</p><div aria-label="企業別・部門別の接点保有状況" class="tablewrap" tabindex="0"><table class="matrix"><thead><tr><th scope="col">企業</th><th scope="col">経営企画<br/>部門</th><th scope="col">情報システム<br/>部門</th><th scope="col">DX・デジタル推進<br/>部門</th><th scope="col">事業・業務<br/>部門</th><th scope="col">工場・生産<br/>部門</th></tr></thead><tbody><tr><th scope="row">A社</th><td class="old">既存</td><td class="old">既存</td><td class="new">新規</td><td class="new">新規</td><td>未接点</td></tr><tr><th scope="row">B社</th><td>未接点</td><td class="old">既存</td><td class="new">新規</td><td>未接点</td><td class="new">新規</td></tr><tr><th scope="row">C社</th><td class="old">既存</td><td class="old">既存</td><td>未接点</td><td class="new">新規</td><td>未接点</td></tr><tr><th scope="row">D社</th><td>未接点</td><td class="old">既存</td><td class="new">新規</td><td>未接点</td><td class="new">新規</td></tr><tr><th scope="row">E社</th><td>未接点</td><td>未接点</td><td class="new">新規</td><td>未接点</td><td>未接点</td></tr></tbody></table></div><div class="matrix-legend"><span><i class="old"></i>利用前からの接点</span><span><i class="new"></i>今回獲得した接点</span><span><i></i>未接点</span></div><div class="matrix-metrics"><div><span>利用前</span><b>24%</b><small>6 / 25</small></div><div><span>利用後</span><b>56%</b><small>14 / 25</small></div><div><span>増加幅</span><b>+32ポイント</b><small>新規8組合せ</small></div></div><p class="note">部門区分は一例です。DX・デジタル推進部門はAI・データ活用や新技術の導入・活用を推進する機能を指します。実際には自社の商材や顧客課題に応じて必要な企業と部門の組合せを定義し、対象外の部門は分母に含めません。</p></div></div>
+<p>Buying Groupとは、特定の購買意思決定に関与する関係者の集まりです。部門カバレッジとは異なり、業務責任者、技術評価者、導入推進者、経済的意思決定者など、購買における役割を基準に接点を評価します。必要な役割や部門は商材・顧客課題によって異なります。</p>
+<h3>定性的な目標も、判断の根拠を事前に決める</h3><p>例えば、業務課題の仮説検証を目的とする場合は、確認したい仮説・質問・どのような回答を支持または反証と判断するかを利用前に設定します。実施後は顧客の具体的な発言や対話記録をもとに評価します。十分な情報が得られなかった場合は未検証とし、無理に結論を出さないことも重要です。</p>
+<p class="rule">短期的な受注や案件創出がすべての施策の目的ではありません。市場探索や関係構築も正当な目的です。重要なのは、実施後に都合のよい指標を選ぶのではなく、事前に定めた目標に対して評価することです。</p></section><section id="cost"><h2><span>05</span>アクティビティの費用対効果</h2>
+<h3>リード獲得単価だけで評価できるか</h3>
+<p>成果報酬型の集客サービスでいう「成果」は、多くの場合セミナーへの申込です。申込があったことは、参加、商談化、案件化を意味しません。また、ターゲットに合致する新規リードであることも保証しません。</p>
+<p>リード獲得単価が低くても、ターゲット外のリードや自社が既に保有するリードが多ければ、新規顧客接点の獲得という目的に対しては、期待した成果が得られていない可能性があります。</p>
+<h3>有効リード獲得単価（eCPA）という考え方</h3>
+<p>筆者は、新規リードの獲得を目的としたマーケティングアクティビティの有効性を評価する際に、CPAに加え、eCPA（Effective Cost per Acquisition：有効リード獲得単価）という指標を用います。</p>
+<p>ここでいう有効リードとは、次の2つの条件を満たすリードです。</p>
+<ul><li>事前に設定したターゲット条件（企業、業界、部門、役職など）に合致している。</li><li>自社がまだ保有していないリードである。</li></ul>
+<div class="metrics ecpa-formula"><div class="tile"><h3>CPA（本資料ではリード獲得単価）</h3><div class="fraction"><span>リード獲得に要した費用</span><span>獲得リード数</span></div></div><div class="tile"><h3>eCPA（有効リード獲得単価）</h3><div class="fraction"><span>リード獲得に要した費用</span><span>ターゲットに合致する自社未保有リード数</span></div></div></div>
+<p class="note">CPA（Cost per Acquisition）は、ここではリード獲得を成果とする場合の単価であり、CPL（Cost per Lead）と同じ算出方法です。本資料におけるeCPAは筆者独自の定義です。</p>
+<p>eCPAを併用することで、セミナーのテーマ、訴求内容、集客チャネルなどを組み合わせたアクティビティが、狙った新規顧客接点をどの程度効率よく獲得できたのかを評価できます。外部サービスの選定だけでなく、自社の企画や次回の投資判断にも活用できます。</p>
+<h3>CPAとeCPAによる評価の違い</h3>
+<p>新規リード獲得を目的とした3つのアクティビティに、それぞれ100万円を投じたモデルケースです。</p>
+<div aria-label="CPAとeCPAの比較" class="tablewrap" tabindex="0"><table class="calc"><thead><tr><th>評価項目</th><th>アクティビティA</th><th>アクティビティB</th><th>アクティビティC</th></tr></thead><tbody>
+<tr><td>リード獲得に要した費用</td><td>1,000,000円</td><td>1,000,000円</td><td>1,000,000円</td></tr>
+<tr><td>獲得リード数</td><td>100件</td><td>70件</td><td>50件</td></tr>
+<tr><td>ターゲット適合リード数</td><td>50件</td><td>50件</td><td>45件</td></tr>
+<tr><td>ターゲット適合率</td><td>50%</td><td>71.4%</td><td>90%</td></tr>
+<tr><td>有効リード数</td><td>15件</td><td>30件</td><td>40件</td></tr>
+<tr><td>有効リード率（獲得リード数に占める割合）</td><td>15%</td><td>42.9%</td><td>80%</td></tr>
+<tr><td>CPA</td><td>10,000円</td><td>14,286円</td><td>20,000円</td></tr>
+<tr><td>eCPA</td><td>66,667円</td><td>33,333円</td><td>25,000円</td></tr>
+</tbody></table></div>
+<div class="tile ecpa-chart" style="margin-top:14px"><h3>獲得単価の比較</h3><div class="matrix-legend"><span><i class="old"></i>CPA</span><span><i class="new"></i>eCPA</span></div><div class="ecpa-series"><b>アクティビティA</b><div class="ecpa-bar"><span>CPA</span><div class="track"><div style="width:14.29%;background:#8da9bd"></div></div><strong>10,000円</strong></div><div class="ecpa-bar"><span>eCPA</span><div class="track"><div style="width:95.24%;background:var(--teal)"></div></div><strong>66,667円</strong></div></div><div class="ecpa-series"><b>アクティビティB</b><div class="ecpa-bar"><span>CPA</span><div class="track"><div style="width:20.41%;background:#8da9bd"></div></div><strong>14,286円</strong></div><div class="ecpa-bar"><span>eCPA</span><div class="track"><div style="width:47.62%;background:var(--teal)"></div></div><strong>33,333円</strong></div></div><div class="ecpa-series"><b>アクティビティC</b><div class="ecpa-bar"><span>CPA</span><div class="track"><div style="width:28.57%;background:#8da9bd"></div></div><strong>20,000円</strong></div><div class="ecpa-bar"><span>eCPA</span><div class="track"><div style="width:35.71%;background:var(--teal)"></div></div><strong>25,000円</strong></div></div><p class="note">共通の目盛りで比較しています。金額は1円単位に四捨五入。</p></div>
+<p class="note" style="margin-top:10px">実在するサービスやアクティビティの実績ではありません。</p>
+<p>CPAだけで比較するとAの費用効率が最も高くなりますが、eCPAで比較するとCが最も低い費用で有効リードを獲得しています。新規顧客接点の獲得という目的に対しては、Cの方が効率的です。ただし、eCPAだけで成果の差が生じた原因を特定することはできません。ターゲット適合率や自社保有リードとの重複状況なども確認し、テーマ、訴求、媒体選定などの改善に役立てます。</p>
+<h3>評価に用いる費用と判定条件をそろえる</h3>
+<p>外部集客サービス単体を比較する場合は外部集客費用を、アクティビティ全体を評価する場合は集客に加えて企画・制作・運営など、事前に定めた費用を含めます。比較対象間で費用の範囲を統一し、新規性の判定は実施前のCRM等の保有データを基準に、同一人物の重複を除いて行います。有効リードが0件の場合、eCPAは算出できません。目標未達として記録します。</p>
+<p>新規リード獲得を目的とする場合は、有効リード数と目標eCPAを事前に設定し、結果を比較します。企業・企業内・Buying Groupのカバレッジは顧客接点の広がりを評価する指標であり、eCPAとは評価する対象が異なります。</p>
+<p>既存顧客との関係強化や休眠リードの再活性化など、新規性を求めない施策にeCPAを一律に適用する必要はありません。目的に応じて評価指標を選びます。</p></section><section id="check"><h2><span>06</span>利用前に確認したいこと</h2><p>目標に合ったサービスを選ぶため、媒体資料の総会員数だけでは分からない点を利用前に確認します。</p><div class="tablewrap"><table class="check"><thead><tr><th>確認項目</th><th>事前に確認する内容</th></tr></thead><tbody><tr><td>対象者の指定</td><td>業種、企業規模、企業名、部門、担当業務、役職をどこまで指定できるか。条件に合う配信可能人数、直近の反応実績はどの程度か。</td></tr><tr><td>自社の顧客データベースとの重複</td><td>既存リード、過去の同一イベント申込者、他媒体経由の重複を除外できるか。除外した場合の課金条件はどうなるか。</td></tr><tr><td>課金・保証条件</td><td>課金対象はクリック、申込、参加、有効リードのいずれか。条件外の申込や無効データ、重複をどう扱うか。件数保証の条件は何か。</td></tr><tr><td>申込・集客方法</td><td>自社LPへの直接登録か、媒体側LPへの登録か。提携媒体や外部広告の利用、ギフト券等のインセンティブの有無と対象条件。</td></tr><tr><td>データの取り扱い</td><td>取得項目、利用目的の通知、第三者提供の適法性、メール・営業連絡の許諾範囲、保管・削除条件。突合する場合も社内ルールに従い、必要性と手段を事前に確認する。</td></tr><tr><td>類似施策の実績</td><td>同じ業界・企業規模・役職・テーマに近い施策での申込数、参加率、ターゲット適合率、フォロー結果。商談化実績があれば定義と計測期間も確認。</td></tr><tr><td>測定方法と獲得後の活動</td><td>目的に応じた成果指標と測定方法を事前に定める。獲得後に誰が、どのような情報提供・対話・営業活動につなげるかを決め、対象条件・獲得経路を識別できるようにする。</td></tr></tbody></table></div><p>また、集客を依頼する前に、セミナーのテーマや内容が対象顧客にとって参加する価値のあるものかを確認します。集客自体を目的に企画するのではなく、顧客への提供価値と獲得後の活動を一緒に考えます。</p><h3>小規模な検証から始める場合</h3><ol><li>接点を持ちたい企業・部門・役職と、現時点で不足している接点を明確にする。</li><li>候補媒体に、条件に合う会員の規模や集客見込み、重複除外の可否を確認する。</li><li>既存の自社集客と識別できる形で実施し、対象に合致する新規接点の獲得状況と、その後の進展を確認する。</li><li>検証結果を踏まえ、継続利用、他媒体への変更、または自社集客への投資を判断する。</li></ol><div class="rule"><p><strong>外部集客サービスは、自社に不足する顧客接点を補うための選択肢として検討する価値があります。</strong> 一方、どの媒体が実際に不足を補えるかは公開会員数だけでは分かりません。既存の接点との重複や対象者の適合性を確認し、利用目的に対して見合う成果が得られるかを判断したいところです。</p></div></section><section id="feedback"><h2><span>07</span>利用実績と評価結果の共有</h2><p>各事業部門やマーケティングチームがスポットで利用した経験を共有することで、どのサービスがどのような顧客層や目的に適しているかという知見を蓄積できます。新たな報告のための業務を増やすのではなく、利用前に決めた内容と施策の結果を対応させて記録します。</p><div class="tablewrap"><table class="check"><thead><tr><th>記録項目</th><th>利用前：事前宣言の例</th><th>利用後：評価の例</th></tr></thead><tbody><tr><td>利用目的・現状</td><td>保険会社20社のうち支払・査定部門に接点があるのは5社。未接点部門を開拓したい。</td><td>利用後は13社で接点保有。増加8社。</td></tr><tr><td>対象・サービス選定理由</td><td>対象20社の支払・査定部門。金融業務部門への集客に強みがあると判断。</td><td>対象部門の適合性を確認。想定よりIT部門の参加が多かった。</td></tr><tr><td>費用・定量目標</td><td>投資100万円、未接点部門を10社開拓。</td><td>100万円、8社開拓。目標達成率80%、1社あたり12.5万円。</td></tr><tr><td>定性目標・評価方法</td><td>顧客との対話により、支払業務のAI活用に関する課題仮説を検証。事前の質問と判定基準で確認。</td><td>対話記録に基づき仮説ごとに支持・反証・未検証を判定し、理由を記録。</td></tr><tr><td>測定の条件・獲得後の活動</td><td>CRMの対象企業・部門の接点保有状況を比較。担当者を決め、個別対話につなげる。</td><td>同一の母集団・定義で比較し、獲得経路とフォローの結果を確認。</td></tr><tr><td>次回の判断・担当者所感</td><td>目標と評価方法を基に、継続利用を判断する。</td><td>部門指定の条件を再確認し、次回は対象をより明確にして検証する。</td></tr></tbody></table></div><p class="note">上記は記入方法を示すモデルケースです。新規リード獲得を目的とする場合は、有効リード数・目標eCPA・費用の範囲も事前に設定し、実績と比較します。実際には商材・利用目的に応じて項目や評価時点を設定します。各社のサービス品質を判断する際は、自社で実施した企画やフォローの影響も区別して考えます。</p></section><section id="sources"><h2><span>08</span>参照情報・調査範囲</h2><p class="note">原則として提供各社の公開ページを参照。EnterpriseZineの会員数は媒体情報掲載サービスの2025年3月更新値を使用しています。調査基準日：2026年12月8日。会員間の重複率、最新の配信可能人数、個別契約条件、利用企業ごとの実績は未確認です。比較表は既存の調査結果を引き継いでおり、今回の構成改訂時に各社の数値・外部リンクを再調査したものではありません。本資料は外部サービスの比較検討を支援する参考情報であり、導入・契約を推奨または決定するものではありません。</p><ol class="refs">
+<li id="s1"><a href="https://marketing.nikkei.com/media/web/prices/event/">日経マーケティングポータル：イベント企画・集客</a></li>
+<li id="s2"><a href="https://www.nikkeibpm.co.jp/item/3656/3656/service/">日経BP：リード獲得コンサルティング</a> ／ <a href="https://www.nikkeibpm.co.jp/campaign/seminar.html">セミナー・イベント</a></li>
+<li id="s3"><a href="https://promotion.itmedia.co.jp/service/event/seminar_promotion">ITmedia：セミナー集客支援</a> ／ <a href="https://promotion.itmedia.co.jp/service/awareness">認知拡大サービス</a> ／ <a href="https://promotion.itmedia.co.jp/service/lead_generation">リード獲得サービス（別メニュー）</a></li>
+<li id="s4"><a href="https://www.sbbit.jp/article/team/teamservice">ビジネス＋IT：事業紹介</a></li>
+<li id="s5"><a href="https://majisemi.com/service/">マジセミ：サービス</a> ／ <a href="https://majisemi.com/service/cost/">サービス・費用</a> ／ <a href="https://majisemi.com/service/blog/casestudy/7290/">テンダ導入事例</a></li>
+<li id="s6"><a href="https://ad-lp.news.mynavi.jp/btob-webinar/private/">TECH＋：カスタマイズ支援型イベント</a> ／ <a href="https://ad-lp.news.mynavi.jp/">BtoB企業向けプロモーション</a> ／ <a href="https://ad-lp.news.mynavi.jp/case/seminar02/">SmartHR導入事例</a></li>
+<li id="s7"><a href="https://biz-study.com/authorities">ビズスタ：BtoBセミナー集客サービス</a></li>
+<li id="s8"><a href="https://www.jbpress.co.jp/list/promotion/seminar">JBpress：セミナー</a> ／ <a href="https://www.jbpress.co.jp/list/promotion/solution/">リードジェネレーション支援</a></li>
+<li id="s9"><a href="https://services.peatix.com/ja/event-promotion/corporate-plan">Peatix：集客サービス（法人プラン）</a></li>
+<li id="s10"><a href="https://enterprisezine.jp/">EnterpriseZine：公式サイト</a> ／ <a href="https://marketing.tmedia.jp/lg-growth/detail/?measure_id=32">LG-GROWTH：媒体・広告情報（2025年3月26日更新）</a></li>
+<li id="s11"><a href="https://www.bizocean.jp/lp/insertion/seminar_2306/">bizocean：セミナー集客</a> ／ <a href="https://www.bizocean.jp/insertion/">広告掲載について</a></li>
+<li id="s12"><a href="https://www.b-forum.net/corporate/service/roundtable/">ビジネス・フォーラム事務局：ラウンドテーブル</a></li>
+<li id="s13"><a href="https://malnage.jp/">まるなげセミナー：集客代行</a> ／ <a href="https://malnage.jp/case/20250106-2/">導入事例（過去契約）</a></li>
+<li id="s14"><a href="https://wizbiz.jp/about/published/">WizBiz：セミナー集客支援</a></li>
+<li id="s15"><a href="https://service.seminar-info.jp/attractingcustomerssupport">セミナーインフォ：保証型集客</a> ／ <a href="https://service.seminar-info.jp/privateevent">セミナーインフォ：単独イベント</a> ／ <a href="https://service.seminar-info.jp/sponcerdevent">セミナーインフォ：協賛イベント</a></li><li id="s16"><a href="https://fitinfo.nikkin.co.jp/seminar/fit-forum/">FITフォーラム：FITフォーラム</a></li><li id="s17"><a href="https://paymentnavi.com/seminar">ペイメントナビ：セミナー支援</a> ／ <a href="https://paymentnavi.com/paymentnews/175886.html">ペイメントナビ：2026年秋協賛募集</a> ／ <a href="https://paymentnavi.com/paymentnews/185724.html">ペイメントナビ：協賛企業掲載</a></li><li id="s18"><a href="https://nikkan-cp-master.nikkan.co.jp/p/adguide">日刊工業新聞社：広告掲載ガイド</a></li><li id="s19"><a href="https://www.logi-today.com/1024336">LOGISTICS TODAY：共催セミナーの例</a> ／ <a href="https://www.logi-today.com/1019255">LOGISTICS TODAY：集客協力の例</a></li><li id="s20"><a href="https://www.manegy.com/ad/">Manegy（マネジー）：広告・集客サービス</a> ／ <a href="https://prtimes.jp/main/html/rd/p/000000420.000042843.html">Manegy（マネジー）：会員基盤・協賛募集の公表</a> ／ <a href="https://www.manegy.com/ad/topics/6/">Manegy（マネジー）：セミナー集客</a></li><li id="s21"><a href="https://promotion.itmedia.co.jp/media">ITmedia：運営メディア紹介（MONOist）</a> ／ <a href="https://promotion.itmedia.co.jp/industry/manufacturing">製造業向けプロモーション</a></li></ol></section></article></div><footer aria-label="サイト情報" class="article-footer"><div class="footer-brand"><strong>MAPS</strong><span>Marketing Advice for Practical Steps</span></div><p class="footer-motto">経験と知見を、実務で使える一歩へ。</p><div class="footer-bottom"><span>© 2026 EY MARKETING</span><span>Personal Insights &amp; Perspectives</span></div></footer></div></main><script>const rows=[...document.querySelectorAll('#market tbody tr')];const category=document.getElementById('category'),price=document.getElementById('price'),search=document.getElementById('search');function filter(){let n=0;for(const row of rows){const match=(!category.value||row.dataset.category.split("|").includes(category.value))&&(!price.value||row.dataset.price===price.value)&&row.textContent.toLowerCase().includes(search.value.trim().toLowerCase());row.hidden=!match;if(match)n++;}document.getElementById('count').textContent=n+'件表示';}category.addEventListener('change',filter);price.addEventListener('change',filter);search.addEventListener('input',filter);document.getElementById('reset').addEventListener('click',()=>{category.value='';price.value='';search.value='';filter();});</script></body></html>
